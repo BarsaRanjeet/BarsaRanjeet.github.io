@@ -66,13 +66,6 @@ const Header = () => {
           >
             Tools
           </Link>
-          <Link
-            className="nav-link nav-link-login"
-            to="/login"
-            onClick={() => setIsMobileMenuOpen(false)}
-          >
-            Login
-          </Link>
         </nav>
       </div>
     </header>

@@ -23,7 +23,7 @@ const MainLayout = () => {
                 {"Hi, I'm"} <span className="gradient-text">Ranjeet Barsa</span>
               </h1>
               <p className="hero-subtitle">
-                Full-Stack Engineer with {years}.{months} years of experience building scalable web applications, microservices, and serverless backends
+                Software Engineer with {years}.{months} years of experience building scalable web applications, microservices, and serverless backends
               </p>
               <div className="hero-actions">
                 <a href="#features" className="btn btn-primary btn-large">

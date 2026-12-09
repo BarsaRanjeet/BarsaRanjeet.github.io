@@ -6,7 +6,7 @@
             "startDate": "14/02/2022",
             "endDate": null,
             "responsibilities": [
-                "Full-Stack Engineer working across Python, Node.js, React.js, TypeScript, AWS, GCP, Firebase, and Adobe App Builder.",
+                "Software Engineer working across Python, Node.js, React.js, TypeScript, AWS, GCP, Firebase, and Adobe App Builder.",
                 "Led AIChatApp.ai (via Leadtech): built scalable real-time chat architecture for 10K+ users, integrated ChatGPT/Claude/Gemini, implemented secure role-based access, and improved delivery using Cloud Build CI/CD.",
                 "Contributed to Thomson Reuters platforms (LEON, GFX, LINSI): developed and optimized microservices on AWS (Lambda/ECS/OpenSearch), improved API performance, reliability, security, and test coverage.",
                 "Performed R&D on Adobe App Builder and delivered training/support to Adobe team members for implementation best practices.",
