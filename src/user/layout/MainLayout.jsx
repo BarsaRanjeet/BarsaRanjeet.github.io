@@ -110,7 +110,7 @@ const MainLayout = () => {
               <div className="about-text">
                 <h2 className="section-title">About Me</h2>
                 <p className="about-description">
-                  Full-Stack JavaScript Developer with 5+ years of experience building scalable web applications, microservices, and serverless backends. Proven ability to deliver high-performance APIs, optimize cloud infrastructure, and lead small teams in agile environments.
+                  Software engineer with {years}.{months} years of experience building scalable web applications, microservices, and serverless backends. Proven ability to deliver high-performance APIs, optimize cloud infrastructure, and lead small teams in agile environments.
                 </p>
                 <p className="about-description">
                   Experienced in designing distributed systems on AWS/GCP, integrating third-party APIs, and automating CI/CD pipelines for faster, more reliable deployments. Strong focus on code quality, observability, and performance optimization across backend and frontend stacks.

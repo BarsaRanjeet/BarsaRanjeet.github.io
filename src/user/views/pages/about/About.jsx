@@ -2,8 +2,13 @@ import React from "react";
 import Header from "../../../components/header/Header";
 import Footer from "../../../components/footer/Footer";
 import "@assets/scss/pages/_about.scss";
+import { experiences } from "@data/work-experience.json";
+import { parseExpYears } from "@utils/experience.util";
+import { calculateExperience } from "@helpers/experience.helper";
 
 const About = () => {
+  const experienceYears = parseExpYears(experiences);
+  const { years, months } = calculateExperience(experienceYears);
   return (
     <div className="about-page">
       <Header />
@@ -13,7 +18,7 @@ const About = () => {
           <div className="container">
             <h1 className="about-hero-title">About Me</h1>
             <p className="about-hero-subtitle">
-              Full-Stack JavaScript Developer passionate about building scalable solutions
+              Full-Stack engineer passionate about building scalable solutions
             </p>
           </div>
         </section>
@@ -25,7 +30,7 @@ const About = () => {
               <div className="profile-text">
                 <h2 className="section-title">Professional Profile</h2>
                 <p className="profile-description">
-                  Full-Stack JavaScript Developer with 5+ years of experience building scalable web applications, microservices, and serverless backends. Proven ability to deliver high-performance APIs, optimize cloud infrastructure, and lead small teams in agile environments.
+                  Software engineer with {years}.{months} years of experience building scalable web applications, microservices, and serverless backends. Proven ability to deliver high-performance APIs, optimize cloud infrastructure, and lead small teams in agile environments.
                 </p>
                 <p className="profile-description">
                   Experienced in designing distributed systems on AWS/GCP, integrating third-party APIs, and automating CI/CD pipelines for faster, more reliable deployments. Strong focus on code quality, observability, and performance optimization across backend and frontend stacks.
